@@ -1,0 +1,18 @@
+# Public repository: only the code needed to reproduce the paper.
+# Everything is ignored except the files listed below.
+*
+!.gitignore
+!README.md
+!buildings.csv
+!requirements_main.txt
+!requirements_moirai.txt
+!covlib.py
+!vsm.py
+!tsfm.py
+!run_cov.py
+!run_moirai.py
+!step6.py
+!step7.py
+!greener.py
+!build_frames.py
+!bdg2.py

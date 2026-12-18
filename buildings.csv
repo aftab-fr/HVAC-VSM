@@ -1,0 +1,42 @@
+building,cohort,dataset,note
+ADR-L01-B01,A,ADRENALIN,
+ADR-L03-B02,A,ADRENALIN,
+ADR-L10-B01,A,ADRENALIN,
+ADR-L14-B01,A,ADRENALIN,
+ADR-L14-B02,A,ADRENALIN,
+ADR-L14-B03,A,ADRENALIN,
+ADR-L14-B04,A,ADRENALIN,
+BDG2-Bull_assembly_Maren,B,BDG2,BDG2 building code Bull_assembly_Maren
+BDG2-Bull_education_Arthur,B,BDG2,BDG2 building code Bull_education_Arthur
+BDG2-Bull_education_Clarice,B,BDG2,BDG2 building code Bull_education_Clarice
+BDG2-Bull_education_Miranda,B,BDG2,BDG2 building code Bull_education_Miranda
+BDG2-Eagle_assembly_Herbert,B,BDG2,BDG2 building code Eagle_assembly_Herbert
+BDG2-Eagle_office_Dallas,B,BDG2,BDG2 building code Eagle_office_Dallas
+BDG2-Fox_education_Cynthia,B,BDG2,BDG2 building code Fox_education_Cynthia
+BDG2-Fox_education_Janina,B,BDG2,BDG2 building code Fox_education_Janina
+BDG2-Fox_education_Marcelina,B,BDG2,BDG2 building code Fox_education_Marcelina
+BDG2-Fox_education_Shirley,B,BDG2,BDG2 building code Fox_education_Shirley
+BDG2-Fox_office_Rowena,B,BDG2,BDG2 building code Fox_office_Rowena
+BDG2-Hog_industrial_Jay,B,BDG2,BDG2 building code Hog_industrial_Jay
+BDG2-Hog_office_Elizbeth,B,BDG2,BDG2 building code Hog_office_Elizbeth
+BDG2-Hog_office_Elke,B,BDG2,BDG2 building code Hog_office_Elke
+BDG2-Hog_office_Roger,B,BDG2,BDG2 building code Hog_office_Roger
+BDG2-Hog_office_Sonny,B,BDG2,BDG2 building code Hog_office_Sonny
+BDG2-Moose_education_Abbie,B,BDG2,BDG2 building code Moose_education_Abbie
+BDG2-Moose_education_Gladys,B,BDG2,BDG2 building code Moose_education_Gladys
+BDG2-Moose_education_Maria,B,BDG2,BDG2 building code Moose_education_Maria
+BDG2-Moose_education_Marlon,B,BDG2,BDG2 building code Moose_education_Marlon
+BDG2-Moose_education_Rene,B,BDG2,BDG2 building code Moose_education_Rene
+BDG2-Peacock_education_Lyle,B,BDG2,BDG2 building code Peacock_education_Lyle
+BDG2-Peacock_lodging_Jamaal,B,BDG2,BDG2 building code Peacock_lodging_Jamaal
+BDG2-Peacock_lodging_James,B,BDG2,BDG2 building code Peacock_lodging_James
+BDG2-Peacock_lodging_Terrie,B,BDG2,BDG2 building code Peacock_lodging_Terrie
+BDG2-Peacock_office_Annie,B,BDG2,BDG2 building code Peacock_office_Annie
+BDG2-Robin_education_Cecilia,B,BDG2,BDG2 building code Robin_education_Cecilia
+BDG2-Robin_education_Leslie,B,BDG2,BDG2 building code Robin_education_Leslie
+BDG2-Robin_education_Madeline,B,BDG2,BDG2 building code Robin_education_Madeline
+BDG2-Robin_education_Margarito,B,BDG2,BDG2 building code Robin_education_Margarito
+BDG2-Robin_education_Mercedes,B,BDG2,BDG2 building code Robin_education_Mercedes
+GreEn-ER-process,A,GreEn-ER,variant with process cooling (robustness check; not counted in the 40)
+GreEn-ER,A,GreEn-ER,
+LBNL-B59,A,LBNL Building 59,
